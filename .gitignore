@@ -1,0 +1,23 @@
+# Carpetas de salida con PDFs y JSON generados
+01_Output/
+
+# Ignorar directamente cualquier PDF (por si se generan en otras carpetas)
+*.pdf
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
